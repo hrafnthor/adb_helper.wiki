@@ -1,23 +1,3 @@
-### Table of Contents
-- [Introduction](#introduction)
-- [Setup](#setup)
-  - [Dependencies](#dependencies)
-  - [Environment variables](#environment-variables)
-- [Usage](#usage)
-  - [Device management](#devices)
-  - [Accessibility](#accessibility)
-  - [Capture](#capture)
-  - [Control](#control)
-  - [Demo](#demo)
-  - [Files](#files)
-  - [Packages](#packages)
-  - [Permissions](#permissions)
-  - [Urls](#urls)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
 # Introduction
 
 This project aims to simplify frequent tasks involving Android Debug Bridge (`adb`), making daily use more convenient for users.
