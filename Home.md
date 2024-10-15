@@ -218,20 +218,73 @@ It is also possible to configure the source selection through environment variab
 
 ## Accessibility
 
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+Android has an extensive array of accessibility features, but turning them on manually through the settings can be tedious. Many, if not all, of the accessibility features can be configured via `adb` and this utility exposes them through the a simple menu selection:
+
+![A gif showing the selection of accessibility features next to a live stream from device](https://github.com/user-attachments/assets/f9a20782-2daf-4277-82ae-e996cb0db7fe)
+
+The capture above is made using [`scrcpy`](https://github.com/Genymobile/scrcpy), but it does not display correctly the color corrections and inversion.
+
+To reset all set accessibility modes, select `'Accessibility' > 'Reset'` as shown in the capture above.
+
+</details>
+
 ## Capture
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+
+</details>
 
 ## Control
 
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+
+</details>
+
 ## Demo
 
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
 
+
+</details>
 
 ## Files
 
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+
+</details>
+
 ## Packages
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+
+</details>
 
 ## Permissions
 
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+
+</details>
+
 ## Urls
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+
+</details>
 
 </details>
