@@ -236,6 +236,18 @@ To reset all set accessibility modes, select `'Accessibility' > 'Reset'` as show
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+The tool offers a few options for capturing content from a device; specifically taking screenshots, capturing a video and livestreaming (via [`scrcpy`](https://github.com/Genymobile/scrcpy))
+
+### Screenshots
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+To take a screenshot of a device, just navigate and select `'Capture' > 'Select device' > 'Screenshot'`:
+
+![adb_helper_screenshot](https://github.com/user-attachments/assets/0113e275-bf10-417b-960f-66b4922e042a)
+
+</details>
 
 </details>
 
