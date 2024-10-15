@@ -192,6 +192,17 @@ The helper will utilize the following environment variables if they are found:
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+### Naming devices
+
+To give permanent names to connected devices navigate to `'Devices' > 'Name sources'` and select each device that should be given a name:
+
+![A gif showing the naming of devices in action](https://github.com/user-attachments/assets/dccc7c4c-0e0e-4832-b435-02b6188b75bb)
+
+The mapping between the device's serial number and the given name will either be stored in a file placed under the set `ADBH_PATH` or directly in a file at `ADBH_MAPPING_PATH`, with the latter taking president. If neither are set, the utility will prompt for a storage destination.
+
+Naming will only persist between runs as long as either environment variable is set and points to a mapping file.
+
+### Locking a selection
 
 
 </details>
