@@ -202,8 +202,17 @@ The mapping between the device's serial number and the given name will either be
 
 Naming will only persist between runs as long as either environment variable is set and points to a mapping file.
 
-### Locking a selection
+### Locking a device selection
 
+Before all actions, the utility will prompt for a device selection. This can become tedious when the focus is on one device for most actions during a set time period.
+
+If only one device is going to be the focus for many actions, then locking the device selection can be done to avoid being prompted for device selection on each new action.
+
+Navigate to `'Devices' > 'Source lock' > 'Lock source selection'` and select a device to lock to. To unlock the selection, select the `'Devices' > 'Source lock' > 'Unlock source selection'` option:
+
+![A gif showing device selection and locking](https://github.com/user-attachments/assets/aed987f2-57e6-4366-bffe-abdf952977d2)
+
+It is also possible to configure the source selection through environment variables. If the `ADBH_SOURCE_FLAG` variable is set then no prompting for device selection will be made. If `ADBH_SOURCE_FLAG` is set to '-s' then `ADBH_SERIAL_NUMBER` will need to be set as well, or the helper will exit with an error.
 
 </details>
 
