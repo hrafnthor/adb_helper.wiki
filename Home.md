@@ -329,6 +329,13 @@ If `scrcpy` is not installed, then the helper will prompt the user about it.
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+The helper has functionality for searching for all declared permissions on the device, as well as selecting a specific permission and modifying which application can have access to it (as long as the permission is a runtime permission).
+
+Navigate and select `'Permissions' > 'List all permissions'` to do so:
+
+![A gif showing the listing of permissions, as well as granting and revoking of them](https://github.com/user-attachments/assets/837a5ba1-dad6-4674-90bc-0ceae456e6ec)
+
+This similar action can also be taken in the context of a specific package. See the [package section](#packages) for more detail.
 
 </details>
 
