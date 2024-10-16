@@ -117,13 +117,13 @@ Standard cli sorting utility.
 | MacOS | Comes standard installed, otherwise check package manager (e.g. [Homebrew](https://brew.sh/)) |
 | Windows | WSL should contain it otherwise check a package manager (e.g. [Chocolatey](https://community.chocolatey.org))|
 
-### bc - OPTIONAL
+### bc
 
 _"An arbitrary precision arithmetic language"_
 
 [docs](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/bc.html)
 
-This tool is only optionally needed, when initiating interactive control options (see [control section](#control)).
+**This tool is only optionally needed**, when initiating interactive control options (see [control section](#control)).
 
 | Platform | Method |
 |----------| --------|
@@ -131,13 +131,13 @@ This tool is only optionally needed, when initiating interactive control options
 | MacOS | Comes standard installed, otherwise check package manager (e.g. [Homebrew](https://brew.sh/)) |
 | Windows | WSL should contain it otherwise check a package manager (e.g. [Chocolatey](https://community.chocolatey.org))|
 
-### expect - OPTIONAL
+### expect
 
 _"Expect is a tool for automating interactive applications."_
 
 [source](https://core.tcl-lang.org/expect/index)
 
-This tool is only optionally needed, when initiating a interactive shell as a specific package (see [package section](#packages)).
+**This tool is only optionally needed**, when initiating a interactive shell as a specific package (see [package section](#packages)).
 
 
 | Platform | Method |
@@ -147,13 +147,13 @@ This tool is only optionally needed, when initiating a interactive shell as a sp
 | Windows | Check a package manager (e.g. [Chocolatey](https://community.chocolatey.org))|
 
 
-### scrcpy - OPTIONAL
+### scrcpy
 
 _"A tool for displaying a controlling Android devices."_
 
 [source](https://github.com/Genymobile/scrcpy)
 
-This tool is only optionally needed, and is only used when triggering the livestreaming.
+**This tool is only optionally needed**, and is only used when triggering the livestreaming.
 
 Instructions to install `scrcpy` can be found in [their documentation](https://github.com/Genymobile/scrcpy?tab=readme-ov-file#get-the-app).
 
