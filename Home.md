@@ -1,8 +1,8 @@
 # Introduction
 
-This project aims to simplify frequent tasks involving Android Debug Bridge (`adb`), making daily use more convenient for users.
+This project aims to simplify frequently done tasks that involve the use of Android Debug Bridge (`adb`), in the hopes of making it's daily use more convenient.
 
-While `adb` offers extensive features, this project doesn't intend to cover all of them.
+While `adb` offers extensive amount of features, it is not the goal of this project to to cover all of them.
 
 # Setup
 
