@@ -196,6 +196,9 @@ Documentation on different use case categories can be found below. Not every asp
 
 ### Naming devices
 
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
 To give permanent names to connected devices navigate to `'Devices' > 'Name sources'` and select each device that should be given a name:
 
 ![A gif showing the naming of devices in action](https://github.com/user-attachments/assets/dccc7c4c-0e0e-4832-b435-02b6188b75bb)
@@ -204,7 +207,12 @@ The mapping between the device's serial number and the given name will either be
 
 Naming will only persist between runs as long as either environment variable is set and points to a mapping file.
 
+</details>
+
 ### Locking a device selection
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
 
 Before all actions, the utility will prompt for a device selection. This can become tedious when the focus is on one device for most actions during a set time period.
 
@@ -215,6 +223,8 @@ Navigate to `'Devices' > 'Source lock' > 'Lock source selection'` and select a d
 ![A gif showing device selection and locking](https://github.com/user-attachments/assets/aed987f2-57e6-4366-bffe-abdf952977d2)
 
 It is also possible to configure the source selection through environment variables. If the `ADBH_SOURCE_FLAG` variable is set then no prompting for device selection will be made. If `ADBH_SOURCE_FLAG` is set to '-s' then `ADBH_SERIAL_NUMBER` will need to be set as well, or the helper will exit with an error.
+
+</details>
 
 </details>
 
@@ -253,6 +263,30 @@ For comparison, taking a screenshot with `adb` normally involves performing all 
 
 ![A gif showing all of the different commands needed to take a screenshot directly through adb](https://github.com/user-attachments/assets/750d08e3-5b85-401e-936e-1cb204a498f5)
 
+
+</details>
+
+### Video
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+Similarly to taking a [screenshot](#screenshots) the helper has an option to capture a video from a connected device. The option is given during capture to turn touch visualization on, just during the capture it self.
+
+Just navigate and select `'Capture' > 'Select device' > 'Video capture'`:
+
+![A gif showing the helper capturing of a video from a connected device](https://github.com/user-attachments/assets/429c87f7-81c7-47f8-a7b2-5b14a66976ae)
+
+</details>
+
+### Live stream
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+For convenience sake there is an option to trigger a live stream from a connected device, but this relies entirely on  [scrcpy](https://github.com/Genymobile/scrcpy), a fantastic piece of software made by Genymotion.
+
+If `scrcpy` is not installed, then the helper will prompt the user about it.
 
 </details>
 
