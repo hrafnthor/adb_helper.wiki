@@ -187,6 +187,8 @@ The helper will utilize the following environment variables if they are found:
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+Documentation on different use case categories can be found below. Not every aspect or action is covered, only what is deemed worthy of highlighting.
+
 ## Devices
 
 <details open>
@@ -245,7 +247,12 @@ The tool offers a few options for capturing content from a device; specifically 
 
 To take a screenshot of a device, just navigate and select `'Capture' > 'Select device' > 'Screenshot'`:
 
-![adb_helper_screenshot](https://github.com/user-attachments/assets/0113e275-bf10-417b-960f-66b4922e042a)
+![A gif showing the helper taking a screenshot from a connected device](https://github.com/user-attachments/assets/0113e275-bf10-417b-960f-66b4922e042a)
+
+For comparison, taking a screenshot with `adb` normally involves performing all of the following steps:
+
+![A gif showing all of the different commands needed to take a screenshot directly through adb](https://github.com/user-attachments/assets/750d08e3-5b85-401e-936e-1cb204a498f5)
+
 
 </details>
 
