@@ -329,7 +329,6 @@ To query any content provider on the device, navigate to `'Content providers' > 
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
-
 </details>
 
 ## Packages
@@ -341,7 +340,9 @@ To query any content provider on the device, navigate to `'Content providers' > 
 
 See [global content provider section](#content-providers) for detail
 
-### Urls
+### Package Urls
+
+See [url section](#urls) for detail
 
 </details>
 
@@ -365,6 +366,9 @@ This similar action can also be taken in the context of a specific package. See 
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+There are actions available for querying for applications that have verified urls, managing default url opening and more. 
+
+![A gif of the helper querying for an owner of specific urls](https://github.com/user-attachments/assets/0eef3014-9681-4a5d-acab-fdb9cfc43581)
 
 </details>
 
