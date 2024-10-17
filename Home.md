@@ -329,6 +329,12 @@ To query any content provider on the device, navigate to `'Content providers' > 
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+To pull files or directories, navigate to the `'Files'` section:
+
+![A gif showing the helper pulling a file from a device](https://github.com/user-attachments/assets/d9a42344-285c-483e-843d-c26664b8cb64)
+
+Similar actions for pulling directories, as well as pushing files and directories, can be found there as well.
+
 </details>
 
 ## Packages
