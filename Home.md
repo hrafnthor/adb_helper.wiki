@@ -25,7 +25,13 @@ Now you should be able to run it and see this prompt:
 
 ![Top level prompt of adb_helper](https://github.com/user-attachments/assets/e1d28274-91b5-480e-8373-cdd53fe9cfde)
 
-If any of the required dependencies are not found, the script will prompt about it and terminate. See the [dependency section](#dependencies) for details
+If any of the required dependencies are not found, the script will prompt about it and terminate. See the [dependency section](#dependencies) for details.
+
+I personally then add an alias to my environment, pointing to the script: 
+
+```bash
+alias adbh=<LOCATION>/scripts/adb_helper.sh
+```
 
 ## Dependencies
 
