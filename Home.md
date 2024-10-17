@@ -32,6 +32,15 @@ I personally then add an alias to my environment, pointing to the script:
 ```bash
 alias adbh=<LOCATION>/scripts/adb_helper.sh
 ```
+## Bash
+
+This script requires at least Bash version 4.2 to run correctly. 
+
+| Operating system | Action |
+| ------- | -------|
+| Linux | Bash should be up to date, but use your package manager to update if need be |
+| MacOs | `brew install bash` |
+| Windows | WSL should come with a new enough Bash |
 
 ## Dependencies
 
