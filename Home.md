@@ -321,6 +321,9 @@ To query any content provider on the device, navigate to `'Content providers' > 
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+To set a device into demo mode, as well as select what icons should be visible, navigate to the `'Demo'` section:
+
+![A gif showing the selection of demo mode actions](https://github.com/user-attachments/assets/5cc93930-dbe5-4589-ac69-d26bf502095e)
 
 </details>
 
