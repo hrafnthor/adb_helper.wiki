@@ -321,6 +321,23 @@ If `scrcpy` is not installed, then the helper will prompt the user about it.
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
+### Content Providers
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+The helper has utility actions for listing any content provider that a package declares as well as rudimentary checks for if they respond to external query. Navigate to `'Packages' > 'Content providers'` (or `'Content providers' > 'Package specific actions'`) to find these actions:
+
+![A gif showing the helper listing and checking exposure of a package's content providers](https://github.com/user-attachments/assets/1fee98fb-e3e4-49c9-8a87-fbf2f3810664)
+
+To query any content provider on the device, navigate to `'Content providers' > 'Query a content provider'`:
+
+![A gif showing the listing and querying of the media content provider](https://github.com/user-attachments/assets/3adb16ac-115a-4842-985a-ec20de4b1a63)
+
+
+</details>
+
+### Urls
 
 </details>
 
