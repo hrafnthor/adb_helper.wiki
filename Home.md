@@ -376,6 +376,7 @@ See [url section](#urls) for detail
 When a package is in debug mode, `adb` can access the internal file storage attributed to the package, which can be real handy when wanting to make quick modifications to, or taking snapshots off, any shared preferences or databases that the application package is using.
 
 #### Databases
+
 <details open>
 	<summary>Click here to collapse or expand section</summary><br />
 
@@ -384,6 +385,21 @@ Simply navigate and select `'Packages' > 'Select specific package' > 'Databases'
 ![A gif showing the helper pulling a database file from an application](https://github.com/user-attachments/assets/4be1a77f-b786-44b6-97bc-5701299d6518)
 
 The database file can then be modified and pushed back up after modifications have been made, using `'Packages' > 'Select specific package' > 'Databases' > 'Push Database'`
+
+</details>
+
+
+#### Shared Preferences
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+
+Simply navigate and select `'Packages' > 'Select specific package' > 'Shared Preferences' > 'Modify preferences` to be presented with a selection of all shared preferences that are present for the selected application. Select one to modify, make the modifications, and the change will be pushed back onto the device overwriting the previous version:
+
+![A gif showing the helper pulling a shared preference file down from a device, making modifications, and pushing them back to the device.](https://github.com/user-attachments/assets/f9b60069-aa9a-4a9f-a743-f5ddaecdb577)
+
+There is also an option for just pulling the shared preference file, without making modifications.
 
 </details>
 
