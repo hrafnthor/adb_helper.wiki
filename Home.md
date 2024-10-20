@@ -368,6 +368,27 @@ See [global content provider section](#content-providers) for detail
 
 See [url section](#urls) for detail
 
+### Development
+
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+When a package is in debug mode, `adb` can access the internal file storage attributed to the package, which can be real handy when wanting to make quick modifications to, or taking snapshots off, any shared preferences or databases that the application package is using.
+
+#### Databases
+<details open>
+	<summary>Click here to collapse or expand section</summary><br />
+
+Simply navigate and select `'Packages' > 'Select specific package' > 'Databases' > 'Pull Database'` to be presented with a selection of all databases that are present for the selected application:
+
+![A gif showing the helper pulling a database file from an application](https://github.com/user-attachments/assets/4be1a77f-b786-44b6-97bc-5701299d6518)
+
+The database file can then be modified and pushed back up after modifications have been made, using `'Packages' > 'Select specific package' > 'Databases' > 'Push Database'`
+
+</details>
+
+</details>
+
 </details>
 
 ## Permissions
